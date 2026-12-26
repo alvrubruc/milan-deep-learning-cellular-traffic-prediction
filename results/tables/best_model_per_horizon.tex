@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Best DL model per prediction horizon (averaged across top 5 cells).}
+\label{tab:best_per_horizon}
+\begin{tabular}{llrrr}
+\toprule
+Horizon & Best DL Model & DL MAE & Naive MAE & Improvement \\
+\midrule
+10 min & GRU & 132.69 & 47.62 & -178.6\% \\
+1 hour & GRU & 295.81 & 124.15 & -138.3\% \\
+3 hours & Transformer & 497.82 & 315.56 & -57.8\% \\
+6 hours & CNN-LSTM & 603.88 & 553.35 & -9.1\% \\
+\bottomrule
+\end{tabular}
+\end{table}

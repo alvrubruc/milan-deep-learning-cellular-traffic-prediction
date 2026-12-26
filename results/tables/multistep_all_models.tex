@@ -1,0 +1,30 @@
+\begin{table}
+\caption{Multi-step prediction: all models at all horizons (Cell 5161).}
+\label{tab:multistep_all}
+\begin{tabular}{llrrrr}
+\toprule
+Horizon & Model & MAE (CDR) & RMSE (CDR) & MAPE (\%) & R² \\
+\midrule
+10 min & Naive & 67.14 & 104.62 & 12.51 & 0.9895 \\
+10 min & LSTM & 196.61 & 306.06 & 36.03 & 0.9099 \\
+10 min & GRU & 161.16 & 227.91 & 37.09 & 0.9500 \\
+10 min & CNN-LSTM & 218.87 & 305.92 & 56.18 & 0.9100 \\
+10 min & Transformer & 272.93 & 433.83 & 48.74 & 0.8190 \\
+1 hour & Naive & 219.81 & 352.62 & 32.88 & 0.8804 \\
+1 hour & LSTM & 400.52 & 592.83 & 102.38 & 0.6620 \\
+1 hour & GRU & 295.41 & 419.69 & 74.84 & 0.8306 \\
+1 hour & CNN-LSTM & 336.29 & 502.87 & 82.34 & 0.7568 \\
+1 hour & Transformer & 378.87 & 651.02 & 60.81 & 0.5924 \\
+3 hours & Naive & 593.13 & 907.69 & 107.01 & 0.2075 \\
+3 hours & LSTM & 661.39 & 1073.62 & 185.08 & -0.1087 \\
+3 hours & GRU & 435.60 & 620.43 & 121.10 & 0.6298 \\
+3 hours & CNN-LSTM & 449.84 & 692.60 & 114.19 & 0.5386 \\
+3 hours & Transformer & 351.51 & 580.50 & 56.33 & 0.6759 \\
+6 hours & Naive & 1056.21 & 1474.36 & 290.64 & -1.0908 \\
+6 hours & LSTM & 612.60 & 882.58 & 165.02 & 0.2508 \\
+6 hours & GRU & 520.89 & 755.98 & 151.40 & 0.4503 \\
+6 hours & CNN-LSTM & 533.71 & 784.44 & 155.32 & 0.4081 \\
+6 hours & Transformer & 516.25 & 754.74 & 110.23 & 0.4521 \\
+\bottomrule
+\end{tabular}
+\end{table}

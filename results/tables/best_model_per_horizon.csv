@@ -1,0 +1,5 @@
+horizon,horizon_label,best_dl_model,best_dl_mae,best_dl_r2,naive_mae,improvement_pct
+1,10 min,GRU,132.6898,0.8169,47.6195,-178.6461
+6,1 hour,GRU,295.8097,-0.1479,124.1459,-138.2758
+18,3 hours,Transformer,497.8152,-2.7134,315.5570,-57.7576
+36,6 hours,CNN-LSTM,603.8820,-3.5695,553.3508,-9.1319

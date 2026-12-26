@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Multi-cell generalization: Naive vs GRU across top 5 cells (h=1, 10 min).}
+\label{tab:multicell}
+\begin{tabular}{rlrrrr}
+\toprule
+Cell ID & Model & MAE (CDR) & RMSE (CDR) & MAPE (\%) & R² \\
+\midrule
+5161 & Naive & 67.14 & 104.62 & 12.51 & 0.9895 \\
+5161 & GRU & 175.54 & 244.23 & 42.27 & 0.9426 \\
+5059 & Naive & 55.35 & 86.81 & 10.27 & 0.9809 \\
+5059 & GRU & 137.56 & 209.57 & 25.15 & 0.8889 \\
+5259 & Naive & 31.78 & 50.00 & 11.18 & 0.9778 \\
+5259 & GRU & 95.08 & 129.16 & 37.80 & 0.8517 \\
+5061 & Naive & 50.00 & 70.58 & 9.90 & 0.9750 \\
+5061 & GRU & 138.99 & 184.03 & 31.52 & 0.8301 \\
+5258 & Naive & 33.83 & 47.71 & 11.40 & 0.9630 \\
+5258 & GRU & 115.17 & 147.33 & 42.87 & 0.6468 \\
+\bottomrule
+\end{tabular}
+\end{table}

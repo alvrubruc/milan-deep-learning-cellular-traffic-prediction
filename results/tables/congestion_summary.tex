@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Best congestion detection model per cell and horizon (P90 threshold).}
+\label{tab:congestion_summary}
+\begin{tabular}{rllrrr}
+\toprule
+Cell & Horizon & Best Model & Best F1 & Naive F1 & $\Delta$ F1 \\
+\midrule
+5161 & 3 hours & LSTM & 0.449 & 0.160 & +0.289 \\
+5161 & 6 hours & CNN-LSTM & 0.350 & 0.018 & +0.331 \\
+5059 & 3 hours & Naive & 0.207 & 0.207 & +0.000 \\
+5059 & 6 hours & Naive & 0.000 & 0.000 & +0.000 \\
+5259 & 3 hours & Naive & 1.000 & 1.000 & +0.000 \\
+5259 & 6 hours & Naive & 1.000 & 1.000 & +0.000 \\
+5061 & 3 hours & GRU & 1.000 & 0.000 & +1.000 \\
+5061 & 6 hours & CNN-LSTM & 1.000 & 0.000 & +1.000 \\
+5258 & 3 hours & Naive & 1.000 & 1.000 & +0.000 \\
+5258 & 6 hours & Naive & 1.000 & 1.000 & +0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

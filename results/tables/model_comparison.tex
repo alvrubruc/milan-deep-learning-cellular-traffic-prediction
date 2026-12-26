@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Comparative performance of all models on the test set (Cell 5161).}
+\label{tab:model_comparison}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & MAE (CDR) & RMSE (CDR) & MAPE (%) & R² & Parameters & Training Time (s) \\
+\midrule
+Naive Persistence & 67.14 & 104.62 & 12.51 & 0.9895 & 0 & 0.0 \\
+MLP & 439.32 & 673.86 & 111.00 & 0.5632 & 299,521 & 36.9 \\
+LSTM & 242.09 & 344.40 & 60.23 & 0.8859 & 121,153 & 294.2 \\
+GRU & 131.79 & 195.76 & 28.08 & 0.9631 & 91,969 & 481.3 \\
+CNN-LSTM & 171.27 & 269.63 & 35.41 & 0.9301 & 77,633 & 93.4 \\
+Transformer & 213.86 & 365.02 & 35.06 & 0.8718 & 71,681 & 2399.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Multi-step prediction performance: Naive vs GRU at different horizons (Cell 5161).}
+\label{tab:multistep}
+\begin{tabular}{llrrrr}
+\toprule
+Horizon & Model & MAE (CDR) & RMSE (CDR) & MAPE (\%) & R² \\
+\midrule
+10 min & Naive & 67.14 & 104.62 & 12.51 & 0.9895 \\
+10 min & GRU & 177.77 & 252.81 & 44.37 & 0.9385 \\
+1 hour & Naive & 219.81 & 352.62 & 32.88 & 0.8804 \\
+1 hour & GRU & 290.14 & 430.59 & 72.83 & 0.8217 \\
+3 hours & Naive & 593.13 & 907.69 & 107.01 & 0.2075 \\
+3 hours & GRU & 587.89 & 896.41 & 167.30 & 0.2271 \\
+6 hours & Naive & 1056.21 & 1474.36 & 290.64 & -1.0908 \\
+6 hours & GRU & 509.59 & 758.40 & 138.43 & 0.4468 \\
+\bottomrule
+\end{tabular}
+\end{table}
